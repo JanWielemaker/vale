@@ -46,6 +46,8 @@ func GetLanguageFromExt(ext string) (*Language, error) {
 		return TypeScript(), nil
 	case ".tsx":
 		return Tsx(), nil
+	case ".prolog":
+		return Prolog(), nil
 	case ".proto":
 		return Protobuf(), nil
 	case ".yml":

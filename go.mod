@@ -2,6 +2,8 @@ module github.com/errata-ai/vale/v3
 
 go 1.25.3
 
+replace github.com/smacker/go-tree-sitter => ../go-tree-sitter
+
 require (
 	github.com/Masterminds/sprig/v3 v3.3.0
 	github.com/adrg/frontmatter v0.2.0
