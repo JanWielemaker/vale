@@ -77,6 +77,7 @@ var FormatByExtension = map[string][]string{
 	`\.(?:org)$`:                      {".org", "markup"},
 	`\.(?:php)$`:                      {".php", "code"},
 	`\.(?:pl|pm|pod)$`:                {".r", "code"},
+	`\.(?:prolog)$`:                   {".prolog", "code"},
 	`\.(?:proto)$`:                    {".proto", "code"},
 	`\.(?:ps1|psm1|psd1)$`:            {".ps1", "code"},
 	`\.(?:rb|Gemfile|Rakefile|Brewfile|gemspec)$`: {".rb", "code"},
